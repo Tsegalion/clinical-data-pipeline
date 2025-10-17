@@ -5,7 +5,7 @@ from sqlalchemy import create_engine, text
 import config
 from dotenv import load_dotenv
 
-# Load environment variables from .env file
+# Load environment variables from .env file -----
 load_dotenv()
 
 def extract():
